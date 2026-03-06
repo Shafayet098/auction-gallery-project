@@ -2,7 +2,7 @@ import React from 'react';
 
 const NavBar = () => {
     return (
-        <div className="navbar container mx-auto bg-white shadow-sm justify-around items-center">
+        <div className="navbar container mx-auto bg-white justify-around items-center">
             <div className="">
                 <a className="text-xl text-black font-bold">Auction<span className='text-orange-400'>Gallery</span></a>
             </div>

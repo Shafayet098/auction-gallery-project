@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Vintage Rolex Watch",
+    "description": "A classic vintage Rolex watch in excellent condition.",
+    "currentBidPrice": 12500,
+    "timeLeft": "2h 15m",
+    "bidsCount": 18,
+    "image": "https://i.ibb.co.com/Xr1T9tqK/Bid1-min.png"
+  },
+  {
+    "id": 2,
+    "title": "Antique Wooden Chair",
+    "description": "Handcrafted antique wooden chair from the 19th century.",
+    "currentBidPrice": 3400,
+    "timeLeft": "5h 40m",
+    "bidsCount": 9,
+    "image": "https://i.ibb.co.com/Q3fXQ326/Bid2-min.png"
+  },
+  {
+    "id": 3,
+    "title": "Luxury Sports Car Model",
+    "description": "Limited edition luxury sports car scale model.",
+    "currentBidPrice": 7800,
+    "timeLeft": "1d 3h",
+    "bidsCount": 25,
+    "image": "https://i.ibb.co.com/7NZ5xDXh/Bid3-min.png"
+  },
+  {
+    "id": 4,
+    "title": "Modern Art Painting",
+    "description": "Original modern art painting by a renowned artist.",
+    "currentBidPrice": 15400,
+    "timeLeft": "6h 10m",
+    "bidsCount": 14,
+    "image": "https://i.ibb.co.com/qL88hgDJ/Bid4-min.png"
+  },
+  {
+    "id": 5,
+    "title": "Gaming Laptop",
+    "description": "High-performance gaming laptop with RTX graphics.",
+    "currentBidPrice": 9200,
+    "timeLeft": "12h 45m",
+    "bidsCount": 31,
+    "image": "https://i.ibb.co.com/svPJ5Swg/Bid5-min.png"
+  },
+  {
+    "id": 6,
+    "title": "Diamond Necklace",
+    "description": "Elegant diamond necklace with premium craftsmanship.",
+    "currentBidPrice": 22000,
+    "timeLeft": "3d 6h",
+    "bidsCount": 22,
+    "image": "https://i.ibb.co.com/7tq7pShx/Bid6-min.png"
+  }
+]
