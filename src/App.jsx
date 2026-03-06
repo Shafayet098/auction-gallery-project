@@ -3,6 +3,7 @@ import Hero from './component/Hero/Hero'
 import NavBar from './component/NavBar/NavBar'
 import Footer from './component/Footer/Footer'
 import Main from './component/Main/Main'
+import { ToastContainer } from 'react-toastify'
 
 function App() {
 
@@ -11,6 +12,7 @@ function App() {
       <NavBar></NavBar>
       <Hero></Hero>
       <Main></Main>
+      <ToastContainer />
       <Footer></Footer>
     </>
   )

@@ -3,16 +3,21 @@ import { MdFavoriteBorder } from 'react-icons/md';
 import Cards from '../Cards/Cards';
 import Card from '../Cards/Card/Card';
 import Cart from '../Cart/Cart';
+import { toast } from 'react-toastify';
 
 const Main = () => {
     const [items, setItems] = useState([]);
     const [show, setShow] = useState(true);
     const [price, setPrice] = useState(0);
 
+    const addNotify = () => toast("Card is added!");
+    const removeNotify = () => toast("Card is removed!");
+
     const handleBidButton = (item) => {
         setShow(false);
         setItems([...items, item])
         addItemsPrice(item)
+        addNotify()
     }
     const addItemsPrice=(item)=>{
         setPrice(price+item.currentBidPrice)
@@ -26,6 +31,7 @@ const Main = () => {
         const newItems = items.filter(item => item.id !== id)
         setItems(newItems);
         removeItemsPrice(id);
+        removeNotify();
     }
 
     // console.log(items)
